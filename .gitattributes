@@ -1,0 +1,16 @@
+# GitHub Linguist Overrides
+# Prevent auto-generated visualization artifacts and documentation from skewing language statistics
+
+graphify-out/** linguist-vendored
+graphify-out/** linguist-generated
+graphify-out/** linguist-detectable=false
+
+archify-out/** linguist-vendored
+archify-out/** linguist-generated
+archify-out/** linguist-detectable=false
+
+docs/** linguist-documentation
+public/docs/** linguist-documentation
+
+# Exclude standalone HTML diagrams/exports from language statistics
+*.html linguist-detectable=false
